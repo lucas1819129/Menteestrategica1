@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Método SPV — Página de Vendas</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#071018;
+      --card:#0f1720;
+      --muted:#98a0a6;
+      --accent:#00b36b;
+      --accent-2:#18c06a;
+      --danger:#e74c3c;
+      --glass: rgba(255,255,255,0.03);
+      --outline: rgba(255,255,255,0.06);
+      --maxw:1100px;
+    }
+    *{box-sizing:border-box;font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial}
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,#06111a 0%, #071018 60%);color:#e7eef6}
+    .container{max-width:var(--maxw);margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{font-weight:800;font-size:22px;letter-spacing:0.6px}
+    .cta-top{background:var(--accent);color:#042016;padding:10px 16px;border-radius:8px;font-weight:700;text-decoration:none}
+    .hero{display:grid;grid-template-columns:1fr;gap:20px;align-items:center;padding:28px 0}
+    .hero-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border:1px solid var(--outline);padding:28px;border-radius:14px}
+    .badge{display:inline-block;background:rgba(0,179,107,0.12);color:var(--accent);padding:6px 10px;border-radius:999px;font-weight:700;margin-bottom:12px}
+    h1{font-size:36px;margin:6px 0 12px;line-height:1.05}
+    p.lead{color:var(--muted);margin:0 0 18px}
+    .btn-primary{display:inline-block;background:var(--accent);color:#032017;padding:14px 18px;border-radius:10px;font-weight:700;text-decoration:none}
+    .pricing{background:linear-gradient(180deg,#0b1418,#071018);border:1px solid rgba(0,0,0,0.3);padding:18px;border-radius:12px;margin-top:12px}
+    .price-old{text-decoration:line-through;color:var(--muted);font-size:14px}
+    .price-new{font-size:28px;font-weight:800;color:var(--accent-2)}
+    .features{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:26px}
+    .feature{background:var(--card);padding:18px;border-radius:12px;border:1px solid var(--outline)}
+    .problems{margin-top:28px;display:grid;gap:16px}
+    .problem{display:flex;gap:16px;align-items:flex-start;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00));border:1px solid rgba(255,255,255,0.03);padding:18px;border-radius:10px}
+    .icon{width:44px;height:44px;border-radius:999px;background:rgba(255,255,255,0.03);display:flex;align-items:center;justify-content:center;font-weight:700}
+    .prob-title{font-weight:700}
+    .prob-solution{color:var(--accent-2);font-weight:700;margin-top:6px}
+    .cta-section{margin-top:26px;padding:24px;background:linear-gradient(180deg, rgba(0,0,0,0.18), rgba(0,0,0,0.06));border-radius:14px;text-align:center}
+    .cta-section h2{margin:0 0 10px;font-size:22px}
+    .benefits{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:12px}
+    .benefit{background:var(--glass);padding:8px 12px;border-radius:10px;border:1px solid var(--outline);font-size:14px}
+    footer{margin-top:36px;padding:22px 0;text-align:center;color:var(--muted)}
+
+    /* Responsividade */
+    @media(min-width:900px){
+      .hero{grid-template-columns:1fr 420px}
+      .features{grid-template-columns:repeat(2,1fr)}
+    }
+    @media(max-width:899px){
+      h1{font-size:28px}
+      .features{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">MENTE <span style="color:var(--accent);">ESTRATÉGICA</span></div>
+      <a class="cta-top" href="#comprar">QUERO COMEÇAR AGORA</a>
+    </header>
+
+    <main class="hero">
+      <section>
+        <div class="hero-card">
+          <span class="badge">+5.000 alunos transformados</span>
+          <h1>Do ZERO aos Primeiros <span style="color:var(--accent-2)">R$ 10.000</span> Online</h1>
+          <p class="lead">O método <strong>SPV</strong> que já transformou milhares de vidas. Aprenda as estratégias exatas para dominar o marketing digital e construir sua renda online.</p>
+
+          <a class="btn-primary" href="https://pay.kiwify.com.br/pFhcTot?afid=ShDATUrI" target="_blank" rel="noopener noreferrer">COMEÇAR AGORA - R$ 19,90</a>
+
+          <div class="pricing" style="margin-top:16px">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
+              <div>
+                <div class="price-old">De R$ 49,90</div>
+                <div class="price-new">R$ 19,90</div>
+              </div>
+              <a class="btn-primary" href="https://pay.kiwify.com.br/pFhcTot?afid=ShDATUrI" target="_blank" rel="noopener noreferrer">GARANTIR MINHA VAGA</a>
+            </div>
+
+            <ul style="margin:12px 0 0;padding-left:18px;color:var(--muted)">
+              <li>Acesso vitalício ao treinamento</li>
+              <li>Bônus exclusivos inclusos</li>
+              <li>Comunidade VIP no Telegram</li>
+              <li>Garantia incondicional de 7 dias</li>
+            </ul>
+          </div>
+
+          <div class="features">
+            <div class="feature"><strong>Funda de Conversão</strong><div style="color:var(--muted);margin-top:6px;font-size:14px">Estrutura completa para transformar visitantes em compradores.</div></div>
+            <div class="feature"><strong>Copywriting Persuasivo</strong><div style="color:var(--muted);margin-top:6px;font-size:14px">Modelos de textos que convertem sem soar apelativo.</div></div>
+            <div class="feature"><strong>Tráfego Orgânico</strong><div style="color:var(--muted);margin-top:6px;font-size:14px">Estratégias para captar clientes sem anúncios pagos.</div></div>
+            <div class="feature"><strong>Análise de Métricas</strong><div style="color:var(--muted);margin-top:6px;font-size:14px">Aprenda a ler dados e otimizar resultados.</div></div>
+          </div>
+        </div>
+
+        <div class="problems">
+          <div class="problem">
+            <div class="icon" style="background:rgba(231,76,60,0.09);color:var(--danger)">!</div>
+            <div>
+              <div class="prob-title">Conta no vermelho todo mês</div>
+              <div class="prob-solution">Renda extra de R$ 3.000 a R$ 15.000 mensais</div>
+              <div style="color:var(--muted);margin-top:8px">Pare de se preocupar com contas em atraso e tenha tranquilidade financeira.</div>
+            </div>
+          </div>
+
+          <div class="problem">
+            <div class="icon" style="background:rgba(0,179,107,0.08);color:var(--accent)">⚑</div>
+            <div>
+              <div class="prob-title">Medo de perder o emprego</div>
+              <div class="prob-solution">Independência financeira total</div>
+              <div style="color:var(--muted);margin-top:8px">Crie múltiplas fontes de renda e nunca mais dependa de um único salário.</div>
+            </div>
+          </div>
+
+          <div class="problem">
+            <div class="icon" style="background:rgba(255,255,255,0.03);color:#fff">❤</div>
+            <div>
+              <div class="prob-title">Sem tempo para a família</div>
+              <div class="prob-solution">Trabalhe de casa no seu tempo</div>
+              <div style="color:var(--muted);margin-top:8px">Ganhe dinheiro online e tenha mais tempo com quem você ama.</div>
+            </div>
+          </div>
+
+          <div class="problem">
+            <div class="icon" style="background:rgba(255,255,255,0.03);color:#fff">★</div>
+            <div>
+              <div class="prob-title">Sonhos sempre adiados</div>
+              <div class="prob-solution">Realize seus objetivos financeiros</div>
+              <div style="color:var(--muted);margin-top:8px">Compre sua casa própria, viaje e viva a vida que sempre sonhou.</div>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+      <aside>
+        <div class="hero-card" style="padding:22px;">
+          <h3 style="margin:0 0 8px">O Método SPV</h3>
+          <p style="color:var(--muted);margin:0 0 12px;font-size:14px">A metodologia exclusiva que transforma iniciantes em afiliados de sucesso.</p>
+
+          <div style="display:grid;gap:12px">
+            <div style="border:1px solid rgba(0,179,107,0.09);padding:14px;border-radius:10px">
+              <div style="font-weight:800;color:var(--accent)">S — Sistema</div>
+              <div style="color:var(--muted);font-size:14px;margin-top:6px">Estruture um sistema replicável que atraia e converta seu público.</div>
+            </div>
+
+            <div style="border:1px solid rgba(255,255,255,0.04);padding:14px;border-radius:10px">
+              <div style="font-weight:800;color:#9bd0ff">P — Processo</div>
+              <div style="color:var(--muted);font-size:14px;margin-top:6px">Processos que garantem consistência e crescimento escalável.</div>
+            </div>
+
+            <div style="border:1px solid rgba(255,255,255,0.04);padding:14px;border-radius:10px">
+              <div style="font-weight:800;color:var(--accent-2)">V — Vendas</div>
+              <div style="color:var(--muted);font-size:14px;margin-top:6px">Técnicas de vendas diretas que convertem visitantes em compradores.</div>
+            </div>
+          </div>
+
+          <div style="margin-top:14px">
+            <a class="btn-primary" href="https://pay.kiwify.com.br/pFhcTot?afid=ShDATUrI" target="_blank" rel="noopener noreferrer" style="width:100%;display:inline-block;text-align:center">QUERO RESOLVER MEUS PROBLEMAS FINANCEIROS</a>
+          </div>
+
+          <div style="margin-top:12px;color:var(--muted);font-size:13px">Garantia de 7 dias • Acesso imediato • Suporte direto</div>
+        </div>
+
+        <div style="margin-top:18px;background:linear-gradient(180deg,#071018,#0b1116);padding:18px;border-radius:12px;border:1px solid var(--outline)">
+          <h4 style="margin:0 0 8px">O que você vai dominar no Marketing Digital</h4>
+          <ul style="margin:0;padding-left:18px;color:var(--muted)">
+            <li>Funis de Conversão</li>
+            <li>Copywriting Persuasivo</li>
+            <li>Tráfego Orgânico</li>
+            <li>Análise de Métricas</li>
+            <li>Automação de Marketing</li>
+            <li>Psicologia do Consumidor</li>
+          </ul>
+        </div>
+
+      </aside>
+    </main>
+
+    <section id="comprar" class="cta-section">
+      <h2>Sua Transformação Começa Agora</h2>
+      <p style="color:var(--muted);margin:8px 0 14px">Não deixe essa oportunidade passar. Milhares já mudaram de vida com o método SPV.</p>
+
+      <div style="display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap">
+        <div style="text-align:center">
+          <div class="price-old">De R$ 49,90</div>
+          <div class="price-new">R$ 19,90</div>
+        </div>
+        <a class="btn-primary" href="https://pay.kiwify.com.br/pFhcTot?afid=ShDATUrI" target="_blank" rel="noopener noreferrer">GARANTIR MINHA VAGA AGORA</a>
+      </div>
+
+      <div class="benefits">
+        <div class="benefit">Acesso vitalício</div>
+        <div class="benefit">Suporte direto</div>
+        <div class="benefit">Bônus exclusivos</div>
+      </div>
+    </section>
+
+    <footer>
+      <div>© <strong>MENTE ESTRATÉGICA</strong> - Todos os direitos reservados</div>
+    </footer>
+  </div>
+</body>
+</html>
